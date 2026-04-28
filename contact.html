@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Medicon — Book an Appointment or Get Support</title>
+<meta name="description" content="Reach the Medicon team to book an appointment, ask about insurance, or get technical support. Available 24/7 by phone, email or chat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-meta"><span>📞 +1 (555) 123-4567</span><span>✉️ communitybuilder2024@gmail.com</span><span>🕒 Mon–Sun · 24/7 Online</span></div>
+    <div><a href="contact.html">Emergency? Talk to a doctor now →</a></div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="logo"><span class="logo-mark">+</span>Medicon</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="contact.html" class="btn btn-primary" style="padding:10px 20px;">Book Appointment</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <h1>Get in touch</h1>
+    <p>Have a question, want to book an appointment or need help with your account? Our care team is here 24/7 to help.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="form-wrap">
+        <h2 style="font-size:26px; margin-bottom:8px;">Send us a message</h2>
+        <p style="color:var(--muted); margin-bottom:22px; font-size:15px;">Fill out the form and we'll get back to you within 1 business hour.</p>
+        <div class="alert success" id="success">✓ Thanks! Your message is ready in your email client.</div>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="field"><label for="name">Full Name</label><input id="name" name="name" required></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel"></div>
+            <div class="field"><label for="topic">Topic</label>
+              <select id="topic" name="topic">
+                <option>Book an appointment</option>
+                <option>Insurance question</option>
+                <option>Technical support</option>
+                <option>Partnership inquiry</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required placeholder="Tell us how we can help..."></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send message</button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <h2 style="font-size:26px; margin-bottom:8px;">Other ways to reach us</h2>
+        <p style="color:var(--muted); font-size:15px;">Prefer phone, email or popping in? Here's how.</p>
+        <div class="contact-item"><div class="icon">📍</div><div><h4>Headquarters</h4><p>123 Health Avenue<br>Boston, MA 10001<br>United States</p></div></div>
+        <div class="contact-item"><div class="icon">📞</div><div><h4>Phone</h4><p>+1 (555) 123-4567 — 24/7 patient support<br>+1 (555) 987-6543 — Insurance & billing</p></div></div>
+        <div class="contact-item"><div class="icon">✉️</div><div><h4>Email</h4><p>communitybuilder2024@gmail.com<br>support@medicon.example<br>partnerships@medicon.example</p></div></div>
+        <div class="contact-item"><div class="icon">🕒</div><div><h4>Office Hours</h4><p>Patient consults: 24/7, all year<br>Office support: Mon–Fri, 8am–8pm EST<br>Emergency: dial 911 immediately</p></div></div>
+        <div class="contact-item"><div class="icon">💬</div><div><h4>Live Chat</h4><p>Available in your account dashboard<br>Avg. response time: under 2 minutes</p></div></div>
+      </div>
+    </div>
+
+    <div class="map-wrap">
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-71.07%2C42.35%2C-71.05%2C42.36&layer=mapnik" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container" style="max-width:820px;">
+    <div class="section-head">
+      <span class="eyebrow">Quick answers</span>
+      <h2>Common questions</h2>
+    </div>
+    <details class="faq-item"><summary>How fast will you respond to my message?</summary><div class="answer">We respond to all contact form submissions within 1 business hour during office hours, and within 4 hours otherwise. For urgent medical issues, please use phone or live chat.</div></details>
+    <details class="faq-item"><summary>Can I book an appointment by phone?</summary><div class="answer">Absolutely — call +1 (555) 123-4567 any time, day or night. Our care coordinators will help you find the right specialist and book a slot.</div></details>
+    <details class="faq-item"><summary>Do you offer in-person visits?</summary><div class="answer">Medicon is a fully online practice, but we partner with local clinics in 14 cities for in-person follow-ups when needed. Ask our care team about partner locations.</div></details>
+    <details class="faq-item"><summary>How do I change or cancel an appointment?</summary><div class="answer">Log in to your dashboard and click "My appointments" — you can reschedule or cancel up to 1 hour before your visit free of charge.</div></details>
+    <details class="faq-item"><summary>Is there a partnership or media inquiry contact?</summary><div class="answer">Yes — please email partnerships@medicon.example or use the contact form and select "Partnership inquiry" as the topic.</div></details>
+  </div>
+</section>
+
+<section class="section" style="background:linear-gradient(135deg,#1e6dd8,#4a9eff); color:#fff; text-align:center;">
+  <div class="container">
+    <h2 style="font-size:36px; font-weight:800; margin-bottom:14px;">Need urgent care?</h2>
+    <p style="font-size:18px; opacity:.9; margin-bottom:26px;">Talk to a doctor in under 15 minutes — any time.</p>
+    <a href="tel:+15551234567" class="btn" style="background:#fff; color:#1e6dd8;">Call +1 (555) 123-4567</a>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff; margin-bottom:14px;"><span class="logo-mark">+</span>Medicon</div>
+        <p style="font-size:14px;">Trusted online medical consultation. Connecting patients with verified specialists for cardiology, pediatrics, dermatology and more — anywhere, anytime.</p>
+        <div class="social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">t</a>
+          <a href="#" aria-label="Instagram">i</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Help Center</a></li>
+          <li><a href="contact.html">Insurance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p style="font-size:13px; margin-bottom:8px;">Get health tips & updates monthly.</p>
+        <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('input').value=''; alert('Thanks for subscribing!');">
+          <input type="email" placeholder="Your email" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 Medicon. All rights reserved. · Built with care for healthier communities.</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
